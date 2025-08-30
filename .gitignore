@@ -1,0 +1,7 @@
+get_token.py
+send_to_taskade.py
+.env
+venv/
+__pycache__/
+*.json
+social_media_posts.md
